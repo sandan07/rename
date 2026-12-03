@@ -1,3 +1,12 @@
+# 一念永恒第四季，adweb，仅本批已证格式和单集
+(?i)^(一念永恒\.A\.Will\.Eternal)\.S04E(?=(?:(?:18|19|20|21|22)\.2026\.1080p\.WEB\-DL\.H265\.AAC\-ADWeb|(?:18|19|20|21|22)\.2026\.2160p\.WEB\-DL\.H265\.DDP2\.0\-ADWeb)(?:\.(?:mkv|mp4))?$) => \1.{[tmdbid=107371;type=tv]} S01E && \{\[tmdbid=107371;type=tv\]\} S01E <> (?i)(?<=S01E[0-9]{2})(?![0-9]) >> EP+165
+# 一念永恒第四季，hhweb，仅本批已证格式和单集
+(?i)^(一念永恒\.A\.Will\.Eternal)\.S04E(?=(?:(?:21|22)\.2020\.2160p\.WEB\-DL\.H\.265\.AAC2\.0\-HHWEB|(?:22)\.2020\.1080p\.WEB\-DL\.H\.265\.AAC2\.0\-HHWEB)(?:\.(?:mkv|mp4))?$) => \1.{[tmdbid=107371;type=tv]} S01E && \{\[tmdbid=107371;type=tv\]\} S01E <> (?i)(?<=S01E[0-9]{2})(?![0-9]) >> EP+165
+# 一念永恒第四季，ourtv，仅本批已证格式和单集
+(?i)^(\[一念永恒完结季\]\.A\.Will\.Eternal)\.S04E(?=(?:(?:18|19|20|22)\.2026\.2160p\.WEB\-DL\.H265\.AAC\-OurTV|(?:22)\.2026\.1080p\.WEB\-DL\.H264\.AAC\-OurTV)(?:\.(?:mkv|mp4))?$) => \1.{[tmdbid=107371;type=tv]} S01E && \{\[tmdbid=107371;type=tv\]\} S01E <> (?i)(?<=S01E[0-9]{2})(?![0-9]) >> EP+165
+# 一念永恒第四季，ubweb，仅本批已证格式和单集
+(?i)^(\[一念永恒\ 第四季\]\.A\.Will\.Eternal\.2026)\.S04E(?=(?:(?:18|19|20|21|22)\.1080p\.WEB\-DL\.H264\.AAC\-UBWEB|(?:18|19|20|21|22)\.2160p\.WEB\-DL\.H265\.AAC\-UBWEB)(?:\.(?:mkv|mp4))?$) => \1.{[tmdbid=107371;type=tv]} S01E && \{\[tmdbid=107371;type=tv\]\} S01E <> (?i)(?<=S01E[0-9]{2})(?![0-9]) >> EP+165
+
 # 罗小黑战记 学前篇【Bilibili / ADWeb】：S01E41–E46 → S02E01–E06
 (?i)^((?:罗小黑战记\.)?The\.Legend\.of\.Luoxiaohei)\.S01E4(?=[1-6]\.2026\.(?:1080|2160)p\.Bilibili\.WEB-DL\.(?:(?:HDR|SDRE)\.)?H26[45]\.AAC-ADWeb\.mkv$) => \1.{[tmdbid=88319;type=tv]} S02E0
 (?i)^((?:\[剧集\])?The Legend of Luoxiaohei) S01E4(?=[1-6] 2026 (?:1080|2160)p Bilibili WEB-DL (?:(?:HDR|SDRE) )?H26[45] AAC-ADWeb(?:$|\[\[连载\] )) => \1 {[tmdbid=88319;type=tv]} S02E0
